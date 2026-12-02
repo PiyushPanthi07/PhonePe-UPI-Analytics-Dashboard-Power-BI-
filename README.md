@@ -8,7 +8,7 @@ An interactive Power BI dashboard built on 300,000 simulated UPI transactions. I
 ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
-![Dashboard overview](images/01-dashboard-overview.png)
+![Dashboard overview](images/dashboard-overview.png)
 
 ---
 
